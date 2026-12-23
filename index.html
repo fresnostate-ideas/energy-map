@@ -13,15 +13,26 @@
 @media(forced-colors:active){.swatch{forced-color-adjust:none}.map-table td{border-color:CanvasText}.demand-control select{forced-color-adjust:auto}}
 @page{size:17in 11in;margin:.35in}
 @media print{html,body{background:#fff;color:#111;font-family:Arial,sans-serif;font-size:10pt;line-height:1.2}.screen-only,.skip{display:none!important}.print-only{display:block!important}.print-title{font-size:21pt;margin:0 0 .05in;font-weight:bold}.print-meta{font-size:11pt;margin:0 0 .09in;overflow-wrap:anywhere}.print-note{font-size:8pt;margin:.04in 0 .08in;color:#333}.print-table{width:100%;border-collapse:collapse;table-layout:fixed}.print-table col.pweek{width:13%}.print-table col.pmilestone{width:24%}.print-table col.penergy{width:21%}.print-table col.pother{width:21%}.print-table th,.print-table td{border:.65pt solid #68717a;padding:.028in .075in;vertical-align:top;text-align:left;overflow-wrap:anywhere}.print-table thead{display:table-header-group}.print-table thead th{font-size:10pt;background:#e8edf2;font-weight:bold}.print-table tbody th{font-weight:normal;background:#f4f6f8}.print-table tbody tr{height:.395in;break-inside:avoid;page-break-inside:avoid}.print-table .week-title{font-size:9pt;line-height:1.15}.print-table .week-date{font-size:8pt;margin:.02in 0;line-height:1.15;color:#333}.print-table .events{font-size:7.2pt;line-height:1.12;margin:.025in 0 0;color:#333}.print-table .events li+li{margin-top:.015in}.print-table td[data-level="low"]{background:#e6f2e4}.print-table td[data-level="moderate"]{background:#fff1c9}.print-table td[data-level="high"]{background:#fbe4e1}.print-table td,.print-table th{-webkit-print-color-adjust:exact;print-color-adjust:exact}.print-demand{font-size:8pt;font-weight:bold;margin:0 0 .025in}.print-entry{white-space:pre-wrap;overflow-wrap:anywhere;font-size:9pt;line-height:1.25}.print-footer{font-size:7.5pt;color:#333;margin:.09in 0 0;overflow-wrap:anywhere}}
+
+/* Version 1.1: compact overview and shared detailed worksheet. */
+.shell{max-width:none;padding:12px clamp(12px,2vw,28px) 20px}.masthead{margin:0 0 10px;padding:0 0 7px;border-bottom:1px solid #b9c2cb}.eyebrow{font-size:.7rem;margin:0 0 2px}h1{font-size:clamp(1.55rem,2.2vw,2rem);margin:0 0 3px;line-height:1.15}.intro{max-width:none;font-size:.9rem;margin:0}.controls{gap:8px 12px;margin:0}.field{gap:2px}.field label{font-size:.8rem}.course-field{flex:1 1 180px;max-width:340px}.semester-field{flex:0 1 150px}.actions{gap:6px;flex:1 1 auto;justify-content:flex-end}.controls input,.controls select,.actions button{min-height:34px;padding:5px 9px;font-size:.82rem}.status{font-size:.75rem;min-height:1.1em;line-height:1.3;margin:4px 0 5px}.status.error{font-size:.85rem}.map-toolbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px 14px;margin:0 0 5px}.map-title{font-size:1rem;margin:0}.view-tools,.mark-tools{display:flex;flex-wrap:wrap;align-items:center;gap:4px}.tool-label{font-size:.76rem;font-weight:700;margin-right:3px}.view-tools button,.mark-tools button{min-height:32px;padding:3px 8px;font-size:.8rem;line-height:1.25;white-space:nowrap}.view-tools button[aria-pressed=true],.mark-tools button[aria-pressed=true]{border:2px solid #164a70;box-shadow:inset 0 -2px #164a70;background:#e8f0f6;padding:2px 7px}.mark-tools button[data-tool=low]{background:var(--low)}.mark-tools button[data-tool=moderate]{background:var(--moderate)}.mark-tools button[data-tool=high]{background:var(--high)}.tool-symbol{display:inline-block;font-weight:800;letter-spacing:.02em;min-width:.7em;margin-right:3px}.map-hint{font-size:.78rem;color:var(--muted);margin:0 0 5px;line-height:1.35}.map-skip{position:absolute;left:-10000px}.map-skip:focus{position:static;display:inline-block}.table-wrap{border-radius:5px;overflow:visible}.overview .table-wrap{overflow-x:auto;overflow-y:visible}.overview .map-table{display:table;min-width:780px;width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0}.overview .map-table colgroup{display:table-column-group}.overview .map-table col{display:table-column}.overview .map-table col.week{width:25%}.overview .map-table col.milestones{width:20%}.overview .map-table col.energy{width:18.5%}.overview .map-table col.other{width:18%}.overview .map-table thead{display:table-header-group;position:static;width:auto;height:auto;overflow:visible;clip:auto;white-space:normal}.overview .map-table tbody{display:table-row-group}.overview .map-table tr{display:table-row;width:auto;border:0}.overview .map-table th,.overview .map-table td{display:table-cell;width:auto;padding:0;vertical-align:middle;border-right:1px solid #8b99a7;border-bottom:1px solid #8b99a7}.overview .map-table th:last-child,.overview .map-table td:last-child{border-right:0}.overview .map-table tbody tr:last-child th,.overview .map-table tbody tr:last-child td{border-bottom:0}.overview .map-table thead th{padding:6px 8px;font-size:.82rem;line-height:1.2}.overview .map-table tbody th{padding:2px 6px;line-height:1.2;white-space:normal}.week-line{display:flex;align-items:baseline;gap:5px;flex-wrap:wrap;font-size:.75rem;line-height:1.15}.week-line strong{font-weight:750;white-space:nowrap}.week-line .compact-date{white-space:nowrap;color:#34475a}.week-line .compact-events{font-size:.69rem;color:#46576a;line-height:1.1}.overview .map-table td{height:25px;position:relative}.cell-button{display:flex;align-items:center;gap:5px;text-align:left;width:100%;height:25px;min-height:25px;min-width:24px;padding:2px 6px;border:0;border-radius:0;background:transparent;font-weight:450;font-size:.78rem;line-height:1.2;overflow:hidden;color:var(--ink)}.cell-button:hover{background:rgba(22,74,112,.09)}.cell-button:focus-visible{outline:3px solid #005fcc;outline-offset:-3px;position:relative;z-index:2}.cell-note{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;flex:1}.cell-mark{flex:0 0 auto;display:inline-flex;align-items:center;gap:4px;font-size:.68rem;font-weight:750;white-space:nowrap}.cell-mark .bars{letter-spacing:-.08em;font-size:.9rem;line-height:1}.cell-button[data-level=low] .cell-mark{color:var(--low-ink)}.cell-button[data-level=moderate] .cell-mark{color:var(--moderate-ink)}.cell-button[data-level=high] .cell-mark{color:var(--high-ink)}.cell-button:empty::after{content:'+';opacity:0;color:#164a70}.cell-button:empty:hover::after,.cell-button:empty:focus-visible::after{opacity:1}.overview .noninstruction th{background:#e5eaf0}.overview .noninstruction td[data-level=unmarked]{background:#f8fafb}.detailed .map-table td{transition:none}.detailed .map-table textarea{min-height:58px}.after-map{margin-top:12px}.reflection{padding:5px 12px}.reflection summary{font-size:.9rem}.footnote{font-size:.8rem}.footnote p{margin:5px 0}.dialog{width:min(540px,calc(100% - 24px));max-height:90vh;overflow:auto;border:1px solid #647384;border-radius:10px;padding:20px;color:var(--ink);background:#fff;box-shadow:0 12px 45px #0004}.dialog::backdrop{background:#15253888}.dialog h2{font-size:1.15rem;margin:0 0 4px}.dialog p{font-size:.9rem;color:var(--muted)}.dialog label{font-weight:700;display:block;margin:12px 0 4px}.dialog textarea{min-height:110px}.dialog select{width:100%}.dialog-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:16px}.dialog-actions button{min-height:40px}.dialog .primary{background:var(--accent);color:#fff}.dialog .primary:hover{background:#103957}
+@media(min-width:1100px){.overview .map-table col.week{width:27%}.overview .map-table col.milestones{width:19%}.overview .map-table col.energy{width:18%}.overview .map-table col.other{width:18%}}
+@media(max-width:950px){.actions{justify-content:flex-start;width:auto}.overview .table-wrap{overflow:auto}.overview .map-table .week-line{flex-wrap:wrap}.overview .map-table tbody th{border-right:1px solid #8b99a7}.overview .map-table tbody td{border-right:1px solid #8b99a7}.overview .map-table tbody td:last-child{border-right:0}.overview .map-table tbody tr:last-child td,.overview .map-table tbody tr:last-child th{border-bottom:0}.view-tools button,.mark-tools button{min-height:38px}.controls input,.controls select,.actions button{min-height:38px}.overview .cell-button{height:29px;min-height:29px}.overview .map-table td{height:29px}}
+@media(forced-colors:active){.cell-button[data-level] .cell-mark{color:CanvasText}.view-tools button[aria-pressed=true],.mark-tools button[aria-pressed=true]{border:2px solid Highlight;box-shadow:none}.cell-button:focus-visible{outline-color:Highlight}.cell-button:hover{outline:1px solid Highlight;outline-offset:-1px}}
+@media print{.print-overview .print-table tbody tr{height:.34in}.print-overview .print-table col.pweek{width:22%}.print-overview .print-table col.pmilestone{width:20%}.print-overview .print-table col.penergy{width:19%}.print-overview .print-table col.pother{width:20%}.print-overview .print-table .week-title,.print-overview .print-table .week-date{display:inline;font-size:8pt;margin-right:5px}.print-overview .print-table .events{font-size:7pt;margin:1px 0 0}.print-overview .print-table .events li{display:inline}.print-overview .print-table .events li+li::before{content:'; '}.print-overview .print-entry{font-size:8pt}.print-overview .print-demand{display:inline-block;margin:0 4px 0 0;font-size:7.5pt}.print-overview .print-entry{display:inline}.print-detail .print-table tbody tr{height:.40in}.dialog{display:none!important}}
+
+/* Keep the semester visible at common laptop viewport heights. */
+@media screen and (min-width:1100px){.masthead{display:grid;grid-template-columns:max-content 1fr;column-gap:20px;align-items:center;padding-bottom:7px;margin-bottom:8px}.masthead .eyebrow{grid-column:1/-1;margin-bottom:0}.masthead h1{margin:0}.masthead .intro{font-size:.82rem;line-height:1.35;max-width:95ch}.status{margin:3px 0 4px}.overview .cell-button{height:24px;min-height:24px}.overview .map-table td{height:24px}.overview .map-table thead th{padding:5px 8px}}
+.overview .map-table th,.overview .map-table td{border-color:#778594}.overview .map-table tbody th{border-color:#778594}.overview .map-table tbody td{border-color:#778594}.overview .table-wrap:focus-visible{outline:3px solid #005fcc;outline-offset:2px}
+@media screen and (max-width:950px){.overview .table-wrap{scroll-padding-left:195px}.overview .map-table thead th:first-child,.overview .map-table tbody th{position:sticky;left:0;z-index:3;box-shadow:1px 0 #778594}.overview .map-table thead th:first-child{z-index:4}.overview .map-table tbody th{background:#f4f6f8}.overview .map-table tbody .noninstruction th{background:#e5eaf0}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <div class="shell screen-only">
 <header class="masthead">
-<p class="eyebrow">Course design &middot; Fresno State</p>
 <h1>Semester Energy Map</h1>
-<p class="intro">Visualize the rhythm of your semester. Map assignment milestones, anticipate demands on students and yourself, and account for other commitments. Identify potential pinch points and opportunities to redistribute workload or provide additional support.</p>
+<p class="intro">Map the rhythm of your semester. Highlight anticipated demands, add notes where useful, and look for pinch points. You do not need to fill every cell.</p>
 </header>
 <main id="main" tabindex="-1">
 <noscript><p class="no-script">This interactive worksheet requires JavaScript. Enable JavaScript in your browser to use it.</p></noscript>
@@ -29,15 +40,19 @@
 <div class="controls">
 <div class="field course-field"><label for="course">Course name or number</label><input id="course" type="text" autocomplete="off" placeholder="e.g., PH 100"></div>
 <div class="field semester-field"><label for="semester">Semester</label><select id="semester"><option value="fall2027">Fall 2027</option><option value="spring2028">Spring 2028</option></select></div>
-<div class="actions"><button id="save" type="button">Download editable map</button><button id="open" type="button">Open map</button><input id="file" type="file" accept=".json,application/json" hidden><button id="print" class="primary" type="button">Print / Save as PDF</button><button id="reset" class="reset" type="button">Clear map</button></div>
+<div class="actions"><button id="save" type="button">Save map</button><button id="open" type="button">Open map</button><input id="file" type="file" accept=".json,application/json" hidden><button id="print" class="primary" type="button">Print / PDF</button><button id="reset" class="reset" type="button">Clear map</button><button id="example" type="button">Load example</button></div>
 </div>
 <p id="status" class="status" role="status" aria-live="polite" aria-atomic="true"></p>
 </section>
-<section aria-labelledby="map-heading">
-<h2 id="map-heading">Fall 2027</h2>
-<div class="instructions"><p>Type into any cell. Optionally mark anticipated demand in the three energy and commitments columns. Each semester includes non-instructional weeks so you can plan around breaks, finals and other commitments.</p><div class="legend" aria-label="Demand levels"><span><i class="swatch unmarked" aria-hidden="true"></i>Not marked</span><span><i class="swatch low" aria-hidden="true"></i>Low</span><span><i class="swatch moderate" aria-hidden="true"></i>Moderate</span><span><i class="swatch high" aria-hidden="true"></i>High</span></div></div>
+<section id="map-section" class="overview" aria-labelledby="map-heading">
+<div class="map-toolbar">
+<h2 id="map-heading" class="map-title">Fall 2027</h2>
+<div class="view-tools" role="group" aria-label="Map view"><span class="tool-label" aria-hidden="true">View</span><button type="button" id="overview" aria-pressed="true">Overview</button><button type="button" id="detailed" aria-pressed="false">Detailed view</button></div>
+<div class="mark-tools" id="mark-tools" role="group" aria-label="Overview interaction"><span class="tool-label" aria-hidden="true">Tool</span><button type="button" data-tool="note" aria-pressed="true">Add / edit note</button><button type="button" data-tool="low" aria-pressed="false"><span class="tool-symbol" aria-hidden="true">&#9646;</span>Low</button><button type="button" data-tool="moderate" aria-pressed="false"><span class="tool-symbol" aria-hidden="true">&#9646;&#9646;</span>Moderate</button><button type="button" data-tool="high" aria-pressed="false"><span class="tool-symbol" aria-hidden="true">&#9646;&#9646;&#9646;</span>High</button><button type="button" data-tool="unmarked" aria-pressed="false">Erase highlight</button></div>
+</div>
+<p id="map-hint" class="map-hint">Select a tool, then a cell. Highlight without writing, or add a note. Blank means unmarked, not low demand.</p>
 <a class="map-skip" href="#after-map">Skip weekly map to reflection prompts</a>
-<div class="table-wrap">
+<div class="table-wrap" id="table-wrap" tabindex="0" role="region" aria-label="Weekly map, scroll horizontally on narrow screens">
 <table id="map-table" class="map-table" role="table" aria-labelledby="map-heading">
 <colgroup><col class="week"><col class="milestones"><col class="energy"><col class="energy"><col class="other"></colgroup>
 <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Week / academic dates</th><th scope="col" role="columnheader">Assignment milestones</th><th scope="col" role="columnheader">Student energy</th><th scope="col" role="columnheader">Instructor energy</th><th scope="col" role="columnheader">Other commitments</th></tr></thead>
@@ -47,10 +62,11 @@
 </section>
 <section class="after-map" id="after-map" tabindex="-1" aria-label="Reflection prompts and calendar information">
 <details class="reflection"><summary>Reading your Energy Map</summary><ul><li>Where do student and instructor demands peak? Where might they collide?</li><li>When might students need additional guidance, office hours, clarification or reassurance?</li><li>Is feedback timed so students can apply it to subsequent learning?</li><li>Where do teaching responsibilities coincide with research, grants, RTP, conferences, service, other courses or personal commitments?</li><li>Where is there room to recover? What could be redistributed, redesigned, scaffolded or removed?</li></ul></details>
-<div class="footnote"><p><strong>Saving and privacy:</strong> One map per semester is stored in this browser when local storage is available. Download an editable map to keep a separate copy or work on another device. Opening a file replaces the saved map for that file's semester after confirmation. No entries are sent to a server by this tool. Avoid entering identifiable student information.</p><p><strong>Printing:</strong> Select tabloid (11 &times; 17 in), landscape in your print dialog if available. The print layout uses the full width and includes all entered text; longer entries may require additional pages. Demand labels are printed even if background colors are disabled.</p><p><strong>Calendar:</strong> <a href="https://academics.fresnostate.edu/about/calendars/next.html">Fresno State 2027&ndash;2028 Academic Calendar</a>. Dates are tentative and subject to change. Weeks are Monday&ndash;Sunday; full-week instructional breaks are not numbered. Version 1.0.</p></div>
+<div class="footnote"><p><strong>Saving and privacy:</strong> One map per semester is stored in this browser when local storage is available. Download an editable map to keep a separate copy or work on another device. Opening a file replaces the saved map for that file's semester after confirmation. No entries are sent to a server by this tool. Avoid entering identifiable student information.</p><p><strong>Printing:</strong> Select tabloid (11 &times; 17 in), landscape in your print dialog if available. Print uses the selected view: Overview for a compact map, Detailed view for more writing space. Both include all entered notes and demand labels; longer entries may require additional pages.</p><p><strong>Calendar:</strong> <a href="https://academics.fresnostate.edu/about/calendars/next.html">Fresno State 2027&ndash;2028 Academic Calendar</a>. Dates are tentative and subject to change. Weeks are Monday&ndash;Sunday; full-week instructional breaks are not numbered. Version 1.1.</p></div>
 </section>
 </main>
 </div>
+<dialog id="editor" class="dialog" aria-labelledby="editor-title" aria-describedby="editor-context"><form id="editor-form"><h2 id="editor-title">Edit cell</h2><p id="editor-context"></p><label for="editor-note">Note (optional)</label><textarea id="editor-note" rows="4"></textarea><label for="editor-level">Anticipated demand</label><select id="editor-level"><option value="unmarked">Not marked</option><option value="low">Low</option><option value="moderate">Moderate</option><option value="high">High</option></select><div class="dialog-actions"><button id="cancel-editor" type="button">Cancel</button><button class="primary" type="submit">Save entry</button></div></form></dialog>
 <div class="print-only" id="print-area"></div>
 <script>
 'use strict';
@@ -99,7 +115,7 @@ function validateMap(key,map){
     for(const [col] of COLS){
       if(!Object.prototype.hasOwnProperty.call(row,col))continue;
       const cell=row[col];if(!isObject(cell)||typeof cell.text!=='string')throw Error('An entry in this file is invalid.');
-      const level=col==='milestones'?'unmarked':cell.level;
+      const level=cell.level ?? 'unmarked';
       if(!LEVELS.some(([v])=>v===level))throw Error('A demand level in this file is invalid.');
       newRow[col]={text:cell.text,level};
     }
@@ -109,11 +125,11 @@ function validateMap(key,map){
 }
 function setStatus(message,error=false){const s=byId('status');if(s.textContent!==message)s.textContent=message;s.classList.toggle('error',error);}
 function load(){
-  try{const raw=localStorage.getItem(STORAGE);if(raw){const saved=JSON.parse(raw);if(saved.version!==1||!isObject(saved.maps))throw Error('Invalid stored map');for(const key of Object.keys(TERMS)){if(saved.maps[key])data[key]=validateMap(key,saved.maps[key]);}if(hasTerm(saved.active))active=saved.active;}}
+  try{const raw=localStorage.getItem(STORAGE);if(raw){const saved=JSON.parse(raw);if(![1,2].includes(saved.version)||!isObject(saved.maps))throw Error('Invalid stored map');for(const key of Object.keys(TERMS)){if(saved.maps[key])data[key]=validateMap(key,saved.maps[key]);}if(hasTerm(saved.active))active=saved.active;}}
   catch(e){storageAvailable=false;setStatus('Browser storage could not be read. Download an editable map to keep your work.',true);}
 }
 function persist(message){
-  try{localStorage.setItem(STORAGE,JSON.stringify({version:1,active,maps:data}));storageAvailable=true;setStatus(message||'Changes saved in this browser.');}
+  try{localStorage.setItem(STORAGE,JSON.stringify({version:2,active,maps:data}));storageAvailable=true;setStatus(message||'Changes saved in this browser.');}
   catch(e){storageAvailable=false;setStatus('Browser storage is unavailable or full. Download an editable map to keep your work.',true);}
 }
 function cellAt(week,col){return data[active].weeks[week]?.[col]||{text:'',level:'unmarked'};}
@@ -123,38 +139,64 @@ function fillWeekHeader(th,week){
   if(week.events.length){const list=el('ul',undefined,'events');for(const event of week.events)list.append(el('li',event.label+' \u00b7 '+event.dates));th.append(list);}
 }
 function resizeTextarea(input){input.style.height='auto';input.style.height=Math.max(input.scrollHeight+2,58)+'px';}
+
+let view='overview',tool='note',editing=null,returnFocus=null;
+const displayLevel=v=>LEVELS.find(([key])=>key===v)?.[1]||'Not marked';
+const bars=v=>({low:'▮',moderate:'▮▮',high:'▮▮▮'}[v]||'');
+const shortEvent={ 'Semester begins':'Semester begins','Instruction begins':'Classes begin','Last day of instruction':'Last class','Consultation days':'Consultation','Final examinations':'Finals','Commencement / celebrations':'Commencement','Semester ends':'Semester ends','Martin Luther King Jr. Day':'MLK Day',"President's Day":"President’s Day",'Thanksgiving break':'Thanksgiving','Spring break':'Spring break'};
+function compactWeek(th,week){
+  const line=el('div',undefined,'week-line');line.append(el('strong',week.title),el('span',week.dates,'compact-date'));
+  if(week.events.length){const event=el('span',week.events.map(e=>shortEvent[e.label]||e.label).join(' · '),'compact-events');event.setAttribute('aria-hidden','true');line.append(event);const full=week.events.map(e=>e.label+' '+e.dates).join('; ');th.title=full;line.append(el('span',full,'sr-only'));}
+  th.append(line);
+}
+function refreshButton(button,week,col,name){
+  const value=cellAt(week.key,col);button.dataset.level=value.level;button.parentElement.dataset.level=value.level;button.replaceChildren();
+  if(value.level!=='unmarked'){const mark=el('span',undefined,'cell-mark');mark.append(el('span',bars(value.level),'bars'),el('span',displayLevel(value.level)));mark.setAttribute('aria-hidden','true');button.append(mark);}
+  if(value.text.trim()){const note=el('span',value.text.replace(/\s+/g,' ').trim(),'cell-note');note.setAttribute('aria-hidden','true');button.append(note);}
+  const description=`${name}, ${week.title}, ${week.dates}. ${displayLevel(value.level)} demand. ${value.text.trim()?'Note: '+value.text:'No note.'}`;
+  button.setAttribute('aria-label',description);button.title=description;
+}
+function openEditor(week,col,name,button){
+  editing={week,col,name};returnFocus=button;const value=cellAt(week.key,col);byId('editor-title').textContent=name;byId('editor-context').textContent=week.title+' · '+week.dates;byId('editor-note').value=value.text;byId('editor-level').value=value.level;byId('editor').showModal();byId('editor-note').focus();
+}
+function setTool(next){tool=next;document.querySelectorAll('[data-tool]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tool===tool)));byId('map-hint').textContent=tool==='note'?'Select any cell to add or edit an optional note or demand level. Blank means unmarked, not low demand. Arrow keys move between cells.':tool==='unmarked'?'Select cells to erase their highlighting. Notes are preserved. Arrow keys move between cells.':'Select cells to mark '+displayLevel(tool).toLowerCase()+' demand. Notes are optional and preserved. Arrow keys move between cells.';}
 function render(){
   byId('semester').value=active;byId('course').value=data[active].course;byId('map-heading').textContent=TERMS[active].name;
+  byId('map-section').className=view;byId('overview').setAttribute('aria-pressed',String(view==='overview'));byId('detailed').setAttribute('aria-pressed',String(view==='detailed'));
+  byId('mark-tools').hidden=view==='detailed';byId('mark-tools').style.display=view==='detailed'?'none':'';
+  if(view==='overview')setTool(tool);else byId('map-hint').textContent='Type into any cell or select its demand level. Switch to Overview at any time to see the semester rhythm.';
   const body=byId('map-body');body.replaceChildren();
-  for(const week of WEEKS[active]){
+  for(const [wi,week] of WEEKS[active].entries()){
     const row=el('tr');row.setAttribute('role','row');if(!week.teaching)row.classList.add('noninstruction');
-    const th=el('th');th.scope='row';th.setAttribute('role','rowheader');fillWeekHeader(th,week);row.append(th);
-    for(const [col,name] of COLS){
-      const id='entry-'+week.key+'-'+col, value=cellAt(week.key,col), td=el('td');td.setAttribute('role','cell');td.dataset.level=value.level;
-      const label=el('label',name,'column-label');label.htmlFor=id;label.append(el('span',' — '+week.title+', '+week.dates,'sr-only'));
-      const input=el('textarea');input.id=id;input.rows=2;input.value=value.text;input.addEventListener('input',()=>{resizeTextarea(input);updateCell(week.key,col,{text:input.value});});
-      td.append(label,input);
-      if(col!=='milestones'){
-        const control=el('div',undefined,'demand-control'), demand=el('label','Demand'), select=el('select');select.id='demand-'+week.key+'-'+col;demand.htmlFor=select.id;demand.append(el('span',' — '+name+', '+week.title+', '+week.dates,'sr-only'));
-        for(const [v,display] of LEVELS){const opt=el('option',display);opt.value=v;select.append(opt);}
-        select.value=value.level;select.dataset.level=value.level;select.addEventListener('change',()=>{td.dataset.level=select.value;select.dataset.level=select.value;updateCell(week.key,col,{level:select.value});});control.append(demand,select);td.append(control);
+    const th=el('th');th.scope='row';th.setAttribute('role','rowheader');if(view==='overview')compactWeek(th,week);else fillWeekHeader(th,week);row.append(th);
+    for(const [ci,[col,name]] of COLS.entries()){
+      const id='entry-'+week.key+'-'+col,value=cellAt(week.key,col),td=el('td');td.setAttribute('role','cell');td.dataset.level=value.level;
+      if(view==='overview'){
+        const button=el('button',undefined,'cell-button');button.type='button';button.id=id;button.dataset.row=wi;button.dataset.col=ci;td.append(button);refreshButton(button,week,col,name);
+        button.addEventListener('click',()=>{if(tool==='note')openEditor(week,col,name,button);else{updateCell(week.key,col,{level:tool});refreshButton(button,week,col,name);if(storageAvailable)setStatus((tool==='unmarked'?'Highlight removed':displayLevel(tool)+' demand marked')+' — '+name+', '+week.title+'.');}});
+        button.addEventListener('keydown',e=>{const offsets={ArrowLeft:[0,-1],ArrowRight:[0,1],ArrowUp:[-1,0],ArrowDown:[1,0]};if(!offsets[e.key])return;const [dr,dc]=offsets[e.key],target=body.querySelector(`[data-row="${wi+dr}"][data-col="${ci+dc}"]`);if(target){e.preventDefault();target.focus();}});
+      }else{
+        const label=el('label',name,'column-label');label.htmlFor=id;label.append(el('span',' — '+week.title+', '+week.dates,'sr-only'));
+        const input=el('textarea');input.id=id;input.rows=2;input.value=value.text;input.addEventListener('input',()=>{resizeTextarea(input);updateCell(week.key,col,{text:input.value});});td.append(label,input);
+        const control=el('div',undefined,'demand-control'),demand=el('label','Demand'),select=el('select');select.id='demand-'+week.key+'-'+col;demand.htmlFor=select.id;demand.append(el('span',' — '+name+', '+week.title+', '+week.dates,'sr-only'));
+        for(const [v,display] of LEVELS){const opt=el('option',display);opt.value=v;select.append(opt);}select.value=value.level;select.dataset.level=value.level;select.addEventListener('change',()=>{td.dataset.level=select.value;select.dataset.level=select.value;updateCell(week.key,col,{level:select.value});});control.append(demand,select);td.append(control);
       }
       row.append(td);
     }
     body.append(row);
   }
-  requestAnimationFrame(()=>body.querySelectorAll('textarea').forEach(resizeTextarea));
+  if(view==='detailed')requestAnimationFrame(()=>body.querySelectorAll('textarea').forEach(resizeTextarea));
 }
 function renderPrint(){
-  const area=byId('print-area');area.replaceChildren();area.append(el('h1','Semester Energy Map','print-title'));
+  const area=byId('print-area');area.className='print-only '+(view==='overview'?'print-overview':'print-detail');area.replaceChildren();area.append(el('h1','Semester Energy Map','print-title'));
   area.append(el('p',TERMS[active].name+'  |  Course: '+(data[active].course||'________________________________________'),'print-meta'));
   area.append(el('p','Map the semester rhythm. Demand levels: Low / Moderate / High / Not marked.','print-note'));
   const table=el('table',undefined,'print-table'), cols=el('colgroup');for(const cls of ['pweek','pmilestone','penergy','penergy','pother'])cols.append(el('col',undefined,cls));table.append(cols);
   const head=el('thead'), header=el('tr');for(const name of ['Week / academic dates',...COLS.map(c=>c[1])]){const th=el('th',name);th.scope='col';header.append(th);}head.append(header);table.append(head);
-  const body=el('tbody');for(const week of WEEKS[active]){const row=el('tr'), th=el('th');th.scope='row';fillWeekHeader(th,week);row.append(th);for(const [col] of COLS){const value=cellAt(week.key,col), td=el('td');td.dataset.level=value.level;if(col!=='milestones'&&value.level!=='unmarked')td.append(el('p',LEVELS.find(([v])=>v===value.level)[1]+' demand','print-demand'));td.append(el('div',value.text,'print-entry'));row.append(td);}body.append(row);}table.append(body);area.append(table,el('p','Fresno State 2027–2028 Academic Calendar · Tentative; subject to change. Source: https://academics.fresnostate.edu/about/calendars/next.html','print-footer'));
+  const body=el('tbody');for(const week of WEEKS[active]){const row=el('tr'), th=el('th');th.scope='row';fillWeekHeader(th,week);row.append(th);for(const [col] of COLS){const value=cellAt(week.key,col), td=el('td');td.dataset.level=value.level;if(value.level!=='unmarked')td.append(el('p',LEVELS.find(([v])=>v===value.level)[1]+' demand','print-demand'));td.append(el('div',value.text,'print-entry'));row.append(td);}body.append(row);}table.append(body);area.append(table,el('p','Fresno State 2027–2028 Academic Calendar · Tentative; subject to change. Source: https://academics.fresnostate.edu/about/calendars/next.html','print-footer'));
 }
 function download(){
-  const payload={format:'semester-energy-map',version:1,semester:active,map:data[active]};
+  const payload={format:'semester-energy-map',version:2,semester:active,map:data[active]};
   const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'}), url=URL.createObjectURL(blob), a=el('a');
   const course=data[active].course.trim().replace(/[^a-z0-9_-]+/gi,'-').replace(/^-+|-+$/g,'').slice(0,60);
   a.href=url;a.download='energy-map-'+active+(course?'-'+course:'')+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);setStatus('Editable map download requested. Keep the JSON file to reopen it later.');
@@ -162,14 +204,30 @@ function download(){
 async function openMap(file){
   if(!file)return;
   try{
-    const payload=JSON.parse(await file.text());if(!isObject(payload)||payload.format!=='semester-energy-map'||payload.version!==1||!hasTerm(payload.semester))throw Error('Choose an Energy Map JSON file downloaded from this tool.');
+    const payload=JSON.parse(await file.text());if(!isObject(payload)||payload.format!=='semester-energy-map'||![1,2].includes(payload.version)||!hasTerm(payload.semester))throw Error('Choose an Energy Map JSON file downloaded from this tool.');
     const imported=validateMap(payload.semester,payload.map), existing=data[payload.semester];
     const hasEntries=existing.course.trim()||Object.values(existing.weeks).some(row=>Object.values(row).some(c=>c.text.trim()||c.level!=='unmarked'));
     if(hasEntries&&!window.confirm('Opening this file will replace your current '+TERMS[payload.semester].name+' map in this browser. Continue?')){setStatus('Open cancelled. Your map has not changed.');return;}
     active=payload.semester;data[active]=imported;render();persist('Opened '+TERMS[active].name+' map. Changes saved in this browser.');
   }catch(e){setStatus('Could not open the map. '+(e instanceof SyntaxError?'The file is not valid JSON.':e.message),true);}
 }
+
+function hasEntries(map){return Boolean(map.course.trim()||Object.values(map.weeks).some(row=>Object.values(row).some(c=>c.text.trim()||c.level!=='unmarked')));}
+function loadExample(){
+  if(hasEntries(data[active])&&!window.confirm('Replace the current '+TERMS[active].name+' map with an example? Save a copy first if you want to keep it.'))return;
+  const map=blank();map.course='Example: Research and writing';const teaching=WEEKS[active].filter(w=>w.teaching);
+  const entries=[[0,'milestones','Introduce research project','unmarked'],[0,'student','Explore topics','low'],[2,'milestones','Topic proposal due','unmarked'],[2,'student','Research and topic selection','moderate'],[3,'instructor','Review proposals','moderate'],[4,'student','Drafting and revision','moderate'],[5,'milestones','Research project due Friday','unmarked'],[5,'student','Deadline pressure','high'],[5,'instructor','Extra office hours; late emails','high'],[5,'other','Grant deadline','high'],[6,'instructor','Grading and feedback','high'],[7,'milestones','Return feedback','unmarked'],[7,'student','Reflect and revise','moderate'],[10,'other','Conference travel','moderate'],[12,'student','','high'],[12,'instructor','','moderate']];
+  for(const [i,col,text,level] of entries){const key=teaching[i]?.key;if(!key)continue;(map.weeks[key]||(map.weeks[key]={}))[col]={text,level};}
+  data[active]=map;view='overview';tool='note';render();persist('Example loaded. Clear map when you are ready to start your own.');
+}
 load();render();if(storageAvailable)setStatus('Changes are saved in this browser when local storage is available.');
+byId('overview').addEventListener('click',()=>{if(view!=='overview'){view='overview';render();}});
+byId('detailed').addEventListener('click',()=>{if(view!=='detailed'){view='detailed';render();}});
+document.querySelectorAll('[data-tool]').forEach(button=>button.addEventListener('click',()=>setTool(button.dataset.tool)));
+byId('example').addEventListener('click',loadExample);
+byId('editor-form').addEventListener('submit',e=>{e.preventDefault();if(!editing)return;const {week,col,name}=editing;updateCell(week.key,col,{text:byId('editor-note').value,level:byId('editor-level').value});if(returnFocus)refreshButton(returnFocus,week,col,name);byId('editor').close();});
+byId('cancel-editor').addEventListener('click',()=>byId('editor').close());
+byId('editor').addEventListener('close',()=>{if(returnFocus?.isConnected)returnFocus.focus();returnFocus=null;editing=null;});
 byId('course').addEventListener('input',e=>{data[active].course=e.target.value;persist();});
 byId('semester').addEventListener('change',e=>{active=e.target.value;render();persist('Showing '+TERMS[active].name+'. Changes saved in this browser.');});
 byId('save').addEventListener('click',download);
@@ -177,7 +235,7 @@ byId('open').addEventListener('click',()=>byId('file').click());
 byId('file').addEventListener('change',e=>{const file=e.target.files[0];e.target.value='';openMap(file);});
 byId('print').addEventListener('click',()=>{renderPrint();window.print();});
 window.addEventListener('beforeprint',renderPrint);
-byId('reset').addEventListener('click',()=>{if(window.confirm('Clear all entries and demand levels for '+TERMS[active].name+'? This cannot be undone unless you have downloaded a copy.')){data[active]=blank();render();persist('Cleared '+TERMS[active].name+' map.');}});
+byId('reset').addEventListener('click',()=>{if(window.confirm('Clear all entries and demand levels for '+TERMS[active].name+'? This cannot be undone unless you have downloaded a copy.')){data[active]=blank();tool='note';render();persist('Cleared '+TERMS[active].name+' map.');}});
 let lastWidth=window.innerWidth;window.addEventListener('resize',()=>{if(window.innerWidth!==lastWidth){lastWidth=window.innerWidth;document.querySelectorAll('#map-body textarea').forEach(resizeTextarea);}});
 </script>
 </body>
